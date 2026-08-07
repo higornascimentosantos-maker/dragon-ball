@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball Z - A Saga Legendária</title>
+    <style>
+        :root {
+            --dbz-orange: #FF7F00;
+            --dbz-blue: #0047AB;
+            --dbz-dark: #121212;
+            --dbz-light: #F4F4F4;
+            --dbz-gold: #FFD700;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dbz-dark);
+            color: var(--dbz-light);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--dbz-blue), #001f4d);
+            border-bottom: 5px solid var(--dbz-orange);
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            color: var(--dbz-gold);
+            font-size: 3rem;
+            text-shadow: 3px 3px 0px #000;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--dbz-light);
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .saga-box {
+            background: #1e1e1e;
+            border-left: 6px solid var(--dbz-orange);
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 1);
+            transition: transform 0.3s ease;
+        }
+
+        .saga-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .saga-box h2 {
+            color: var(--dbz-orange);
+            font-size: 2rem;
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--dbz-blue);
+            padding-bottom: 5px;
+        }
+
+        .saga-content {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .saga-content {
+                flex-direction: row;
+                align-items: center;
+            }
+            .saga-content.reverse {
+                flex-direction: row-reverse;
+            }
+        }
+
+        .saga-text {
+            flex: 1;
+            font-size: 1.05rem;
+        }
+
+        .saga-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .saga-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            border: 3px solid var(--dbz-blue);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+
+        footer {
+            background-color: #0b0b0b;
+            text-align: center;
+            padding: 20px;
+            border-top: 3px solid var(--dbz-orange);
+            color: #777;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>DRAGON BALL Z</h1>
+        <p>A História Definitiva dos Guerreiros Z</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Introdução / Saga Saiyajin -->
+        <section class="saga-box">
+            <h2>1. A Saga Saiyajin: A Revelação</h2>
+            <div class="saga-content">
+                <div class="saga-text">
+                    <p>A história começa anos após o fim de Dragon Ball clássico. Goku agora é adulto, casado com Chi-Chi e pai de Gohan. A paz é quebrada com a chegada misteriosa de <strong>Raditz</strong>, que se revela ser o irmão mais velho de Goku.</p>
+                    <p>Raditz revela que Goku pertence a uma raça guerreira alienígena chamada <strong>Saiyajins</strong>, e que seu verdadeiro nome é Kakaroto. Para salvar a Terra, Goku se une ao seu antigo arquirrival, Piccolo, sacrificando sua própria vida para derrotar Raditz. No entanto, outros dois Saiyajins mais poderosos, Nappa e o príncipe Vegeta, estão a caminho da Terra.</p>
+                </div>
+                <div class="saga-image">
+                    <!-- Substitua o link da imagem se desejar outra ilustração -->
+                    <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=600&auto=format&fit=crop&q=60" alt="Goku e os Guerreiros Z">
+                </div>
+            </div>
+        </section>
+
+        <!-- Saga de Frieza -->
+        <section class="saga-box">
+            <h2>2. A Saga de Frieza: O Lendário Super Saiyajin</h2>
+            <div class="saga-content reverse">
+                <div class="saga-text">
+                    <p>Buscando as Esferas do Dragão originais para ressuscitar seus amigos caídos na luta contra os Saiyajins, Gohan, Kuririn e Bulma viajam para o planeta <strong>Nameck</strong>.</p>
+                    <p>Lá, eles enfrentam o tirano galáctico <strong>Frieza</strong>, responsável pela destruição do planeta Vegeta. A batalha atinge seu clímax quando Goku, enfurecido pela morte de Kuririn, finalmente desperta a lenda milenar e se transforma no primeiro <strong>Super Saiyajin</strong> da era moderna, derrotando o cruel Frieza em um combate épico.</p>
+                </div>
+                <div class="saga-image">
+                    <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?w=600&auto=format&fit=crop&q=60" alt="Universo Dragon Ball Z">
+                </div>
+            </div>
+        </section>
+
+        <!-- Saga dos Andróides e Cell -->
+        <section class="saga-box">
+            <h2>3. A Saga dos Andróides e Cell</h2>
+            <div class="saga-content">
+                <div class="saga-text">
+                    <p>Um misterioso jovem do futuro chamado <strong>Trunks</strong> chega para alertar os Guerreiros Z sobre uma nova ameaça: andróides criados pelo Dr. Gero da Red Ribbon, projetados para matar Goku.</p>
+                    <p>Além dos andróides 17 e 18, surge <strong>Cell</strong>, uma bio-arma perfeita que precisa absorvê-los para atingir sua forma perfeita. Durante os "Jogos de Cell", Gohan supera os limites superando seu pai ao alcançar o nível de <strong>Super Saiyajin 2</strong>, destruindo Cell de uma vez por todas após o trágico sacrifício de Goku.</p>
+                </div>
+                <div class="saga-image">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&auto=format&fit=crop&q=60" alt="Batalha épica Dragon Ball">
+                </div>
+            </div>
+        </section>
+
+        <!-- Saga de Majin Boo -->
+        <section class="saga-box">
+            <h2>4. A Saga de Majin Boo: A Batalha Final</h2>
+            <div class="saga-content reverse">
+                <div class="saga-text">
+                    <p>Anos de paz se passam até que um mago maligno chamado Babidi tenta ressuscitar uma criatura má e ancestral conhecida como <strong>Majin Boo</strong>. Para enfrentar essa ameaça, os heróis recorrem a técnicas avançadas.</p>
+                    <p>Novas transformações impressionantes marcam essa fase, como o <strong>Super Saiyajin 3</strong> e a técnica da Fusão (criando Gotenks e Vegito). No fim, após incontáveis reviravoltas e a destruição da Terra, Goku derrota Majin Boo usando a poderosa <strong>Genki-Dama</strong> (Spirit Bomb), com a energia de todos os habitantes do universo restaurados pelas Esferas do Dragão.</p>
+                </div>
+                <div class="saga-image">
+                    <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=60" alt="Poder máximo Dragon Ball">
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Página Tributo a Dragon Ball Z. Criado para fãs da obra de Akira Toriyama.</p>
+    </footer>
+
+</body>
+</html>
